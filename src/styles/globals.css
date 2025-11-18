@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  /* Natural Weaving Colors */
+  --soft-green: #7a9b76;
+  --beige: #e8dcc4;
+  --brown: #8b6f47;
+  
+  /* Sasirangan Accent Colors */
+  --maroon: #7d2c2f;
+  --gold: #d4a574;
+  --deep-blue: #1e3a5f;
+  
+  /* Neutral Colors */
+  --cream: #faf7f2;
+  --warm-gray: #e5dfd5;
+  --dark-text: #2d2d2d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  background-color: var(--cream);
+  color: var(--dark-text);
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
